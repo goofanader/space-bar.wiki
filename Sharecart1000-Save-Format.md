@@ -6,8 +6,7 @@ Simply writes the worldX and worldY values of the Player object. It does not use
 ## Miscs
 * 0: score
 * 1: hiscore
-* 2: not used in Version 1.*
-    * will be used to determine the number of lives a player gets.
+* 2: determines number of lives if Switch0 = TRUE, otherwise not used
 * 3: not used in Version 1.*
 
 ## PlayerName
@@ -16,7 +15,7 @@ Loads it into the Name field when it's a game over. Saves over the name with the
 ## Switches
 Randomly changes the switch values when a player name is entered in Version 1.*.
 
-### Future Use of Switches
+### Future Use of Switches and What They Stand For
 Except for switches 0-2 and 7, any switch turned true has an equal chance of activating since the other switches are different game modes for Space Bar.
 
 * 0: Turns on/off a variable number of lives.
