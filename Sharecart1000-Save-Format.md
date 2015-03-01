@@ -7,7 +7,7 @@ Simply writes the worldX and worldY values of the Player object. It does not use
 * 0: score
 * 1: hiscore
 * 2: determines number of lives if Switch0 = TRUE, otherwise not used
-* 3: not used in Version 1.*
+* 3: determines number of bombs (modded with max number of bombs, which is 3)
 
 ## PlayerName
 Loads it into the Name field when it's a game over. Saves over the name with the new name typed in.
